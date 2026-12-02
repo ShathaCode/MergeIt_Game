@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2db6a1760ffcad4d9d746b4cc5fed82, type: 3}
+  m_Name: Theme_Fruits
+  m_EditorClassIdentifier: 
+  themeId: fruits
+  displayName: Fruits
+  subtitle: Classic Watermelon Merge
+  isImplemented: 1
+  cardPreviewSprite: {fileID: 21300000, guid: 623c99cef3e6c014589e22a8de0b857c, type: 3}
+  gameplaySceneName: 
+  backgroundSprite: {fileID: 21300000, guid: 8207940a0cc181043803d71ae95d3f91, type: 3}
+  dropperSprite: {fileID: 21300000, guid: 0324cf653fe90b247afcdd9b0d267e9f, type: 3}
+  bubbleSprite: {fileID: 21300000, guid: c2900f86262a77340832793e72842c86, type: 3}
+  cycleArrowSprite: {fileID: 21300000, guid: 698e0d75248d0cb499dac51d9d2b29ac, type: 3}
+  particleSprite: {fileID: 21300000, guid: 695b8bb613ec757469cdab9af4d33898, type: 3}
+  boxFrameColor: {r: 0.98, g: 0.957, b: 0.616, a: 1}
+  boxFillColor: {r: 0.969, g: 0.706, b: 0.678, a: 0.38}
+  dangerLineColor: {r: 1, g: 0.2, b: 0.25, a: 0.95}
+  aimLineColor: {r: 1, g: 1, b: 1, a: 0.9}
+  scoreTextColor: {r: 1, g: 0.91, b: 0.38, a: 1}
+  scoreOutlineColor: {r: 0.45, g: 0.35, b: 0.06, a: 1}
+  backgroundMusic: {fileID: 8300000, guid: 66329c35eddc19945b8cd5a66b0850f9, type: 3}
+  dropSfx: {fileID: 8300000, guid: e993f296c913bb14bb62d00bf7bf1760, type: 3}
+  mergeSfx: {fileID: 8300000, guid: 031e38af1b672d2449997fd438a9c648, type: 3}
+  maxTierSfx: {fileID: 8300000, guid: c5ecc68cba04a54479a17a941f2bcbdb, type: 3}
+  gameOverSfx: {fileID: 8300000, guid: afcfa12f17d706541a5f1fafbb5a27ff, type: 3}
+  buttonClickSfx: {fileID: 8300000, guid: af6b2dd785b27724587f192e2d715528, type: 3}
+  highestStartingIndex: 4
+  tiers:
+  - itemName: Cherry
+    tierIndex: 0
+    sprite: {fileID: 21300000, guid: 223adc750a4bf8a48aa2e84a979f1287, type: 3}
+    scale: 0.135
+    colliderRadius: 1.9
+    colliderOffset: {x: 0, y: -0.04}
+    mass: 2.2
+    pointsOnMerge: 1
+    mergeParticleColor: {r: 0.9, g: 0.29, b: 0.43, a: 1}
+    optionalPhysicsPrefab: {fileID: 5401266691568629494, guid: 785ed3c6fd570a5459b3e955c0e14702, type: 3}
+    optionalPreviewPrefab: {fileID: 55036610488718127, guid: a9512cf3a9270844096df9474de2123e, type: 3}
+  - itemName: Strawberry
+    tierIndex: 1
+    sprite: {fileID: 21300000, guid: 6d98d91e995054d4bb263fd60e21769f, type: 3}
+    scale: 0.188
+    colliderRadius: 1.88
+    colliderOffset: {x: 0, y: -0.1}
+    mass: 2.08
+    pointsOnMerge: 3
+    mergeParticleColor: {r: 0.92, g: 0.22, b: 0.28, a: 1}
+    optionalPhysicsPrefab: {fileID: 1073175457523035074, guid: cf0bf4f6d870eaf45bcdd8658fcf195e, type: 3}
+    optionalPreviewPrefab: {fileID: 7097037851063638913, guid: fdf3b13a2b406a84ab0f3193851ef38a, type: 3}
+  - itemName: Grape
+    tierIndex: 2
+    sprite: {fileID: 21300000, guid: 18e0e8471caea4d4eaf8860041de6194, type: 3}
+    scale: 0.245
+    colliderRadius: 1.85
+    colliderOffset: {x: 0, y: -0.14}
+    mass: 1.96
+    pointsOnMerge: 6
+    mergeParticleColor: {r: 0.64, g: 0.27, b: 0.83, a: 1}
+    optionalPhysicsPrefab: {fileID: 2446764758768106529, guid: a058162ece5730245845c9918e9ecf88, type: 3}
+    optionalPreviewPrefab: {fileID: 8308751396968508324, guid: 7a707659cf01f9a40a02f94a9cfbb706, type: 3}
+  - itemName: Orange
+    tierIndex: 3
+    sprite: {fileID: 21300000, guid: 6ba70e72f74ebda46b37090a356c383d, type: 3}
+    scale: 0.325
+    colliderRadius: 1.92
+    colliderOffset: {x: 0, y: -0.04}
+    mass: 1.84
+    pointsOnMerge: 10
+    mergeParticleColor: {r: 1, g: 0.68, b: 0.15, a: 1}
+    optionalPhysicsPrefab: {fileID: 261435035291155219, guid: 9442c35766b1c4c4fb993e8d8a988a0c, type: 3}
+    optionalPreviewPrefab: {fileID: 4481506656600157275, guid: 77a376f05bede2f478d9cf2f7b983368, type: 3}
+  - itemName: Mandarin
+    tierIndex: 4
+    sprite: {fileID: 21300000, guid: 86cd9cd3a63999a4ea35492bcf7ce0d5, type: 3}
+    scale: 0.388
+    colliderRadius: 1.92
+    colliderOffset: {x: 0, y: -0.06}
+    mass: 1.72
+    pointsOnMerge: 15
+    mergeParticleColor: {r: 1, g: 0.49, b: 0.09, a: 1}
+    optionalPhysicsPrefab: {fileID: 6235935383517606944, guid: a3d1c63f36420b641a5498cbd76c2054, type: 3}
+    optionalPreviewPrefab: {fileID: 6360086530858373797, guid: 45e05dff59c115b49a3d205c0690b5f5, type: 3}
+  - itemName: Apple
+    tierIndex: 5
+    sprite: {fileID: 21300000, guid: da24484bc7e7e4344bca7cf8f39311ae, type: 3}
+    scale: 0.46
+    colliderRadius: 1.92
+    colliderOffset: {x: 0, y: -0.14}
+    mass: 1.6
+    pointsOnMerge: 21
+    mergeParticleColor: {r: 0.91, g: 0.14, b: 0.14, a: 1}
+    optionalPhysicsPrefab: {fileID: 1430414408325234988, guid: 5dc51a0df64261c4eb3445e37508c64f, type: 3}
+    optionalPreviewPrefab: {fileID: 2140064393303664988, guid: 05b3db1a36f0396469e63d521635f375, type: 3}
+  - itemName: Pear
+    tierIndex: 6
+    sprite: {fileID: 21300000, guid: af15487a70547c74990a4919cf772b27, type: 3}
+    scale: 0.505
+    colliderRadius: 1.9
+    colliderOffset: {x: 0, y: -0.34}
+    mass: 1.48
+    pointsOnMerge: 28
+    mergeParticleColor: {r: 0.96, g: 0.83, b: 0.28, a: 1}
+    optionalPhysicsPrefab: {fileID: 1896958029738372103, guid: 07fd763da9e914645ab7b6efabd9a046, type: 3}
+    optionalPreviewPrefab: {fileID: 8135775890075469633, guid: 08c6a4134bfba274aa6e8b0eef956444, type: 3}
+  - itemName: Peach
+    tierIndex: 7
+    sprite: {fileID: 21300000, guid: c7611beae075f0b449a29e56201a3330, type: 3}
+    scale: 0.575
+    colliderRadius: 1.94
+    colliderOffset: {x: 0, y: -0.06}
+    mass: 1.36
+    pointsOnMerge: 36
+    mergeParticleColor: {r: 1, g: 0.62, b: 0.5, a: 1}
+    optionalPhysicsPrefab: {fileID: 7860510796370149058, guid: 0585ae0d8f95d804db663ff055f10fe2, type: 3}
+    optionalPreviewPrefab: {fileID: 4491981945145370213, guid: f613d87187497ee498524e25c78d98e5, type: 3}
+  - itemName: Pineapple
+    tierIndex: 8
+    sprite: {fileID: 21300000, guid: f24a9682ed1e5304a847ac166771bc92, type: 3}
+    scale: 0.625
+    colliderRadius: 1.86
+    colliderOffset: {x: 0, y: -0.36}
+    mass: 1.24
+    pointsOnMerge: 45
+    mergeParticleColor: {r: 1, g: 0.88, b: 0.25, a: 1}
+    optionalPhysicsPrefab: {fileID: 5832197870564199545, guid: bc116d43a3f814f4f8785003c604de41, type: 3}
+    optionalPreviewPrefab: {fileID: 3406487576132757862, guid: 88a6e72fa77d57b4aa54c8a8c1c170bb, type: 3}
+  - itemName: Melon
+    tierIndex: 9
+    sprite: {fileID: 21300000, guid: be67784aa94b49f4cb3b74e820a7e298, type: 3}
+    scale: 0.7
+    colliderRadius: 1.94
+    colliderOffset: {x: 0, y: -0.06}
+    mass: 1.12
+    pointsOnMerge: 55
+    mergeParticleColor: {r: 0.73, g: 0.91, b: 0.61, a: 1}
+    optionalPhysicsPrefab: {fileID: 5218524929153049404, guid: a7a7316aa79308a40846650ab897ec4d, type: 3}
+    optionalPreviewPrefab: {fileID: 8678379224897100520, guid: 4f4a4bc0bf573774fb1300afb43810f1, type: 3}
+  - itemName: Watermelon
+    tierIndex: 10
+    sprite: {fileID: 21300000, guid: 623c99cef3e6c014589e22a8de0b857c, type: 3}
+    scale: 0.81
+    colliderRadius: 1.94
+    colliderOffset: {x: 0, y: -0.04}
+    mass: 1
+    pointsOnMerge: 66
+    mergeParticleColor: {r: 0.34, g: 0.73, b: 0.34, a: 1}
+    optionalPhysicsPrefab: {fileID: 7393383589889710947, guid: 7ed87f20f0cdb9e4c83597764c19398a, type: 3}
+    optionalPreviewPrefab: {fileID: 9041871545687801304, guid: 450b05e5e8e195343bdd0681922b84fe, type: 3}

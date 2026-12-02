@@ -1,0 +1,158 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2db6a1760ffcad4d9d746b4cc5fed82, type: 3}
+  m_Name: Theme_Space
+  m_EditorClassIdentifier: 
+  themeId: space
+  displayName: Space
+  subtitle: Reach the Sun - beware the solar wind!
+  isImplemented: 1
+  cardPreviewSprite: {fileID: -2793304568864600292, guid: 561c1fd3644845e4fb57ae5664875232, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: 11db874474f331940abee77f11322bd6, type: 3}
+  dropperSprite: {fileID: 5488416831070599175, guid: b5e30af36aa6c12408f98d32f8cfb2eb, type: 3}
+  bubbleSprite: {fileID: 6937817954938267909, guid: 317bc1715cf2d0847abfb014fe424891, type: 3}
+  evolutionWheelSprite: {fileID: 21300000, guid: 7ae837f52ad4ec64f8ea4512ddc2f2a3, type: 3}
+  cycleArrowSprite: {fileID: 21300000, guid: 698e0d75248d0cb499dac51d9d2b29ac, type: 3}
+  particleSprite: {fileID: 21300000, guid: 695b8bb613ec757469cdab9af4d33898, type: 3}
+  boxFrameColor: {r: 1, g: 0.84, b: 0.5, a: 1}
+  boxFillColor: {r: 0.16, g: 0.2, b: 0.45, a: 0.35}
+  dangerLineColor: {r: 1, g: 0.25, b: 0.28, a: 0.95}
+  aimLineColor: {r: 1, g: 1, b: 1, a: 0.9}
+  scoreTextColor: {r: 0.36, g: 0.24, b: 0.55, a: 1}
+  scoreOutlineColor: {r: 1, g: 1, b: 1, a: 0.85}
+  backgroundMusic: {fileID: 0}
+  dropSfx: {fileID: 8300000, guid: e993f296c913bb14bb62d00bf7bf1760, type: 3}
+  mergeSfx: {fileID: 8300000, guid: 031e38af1b672d2449997fd438a9c648, type: 3}
+  maxTierSfx: {fileID: 8300000, guid: c5ecc68cba04a54479a17a941f2bcbdb, type: 3}
+  gameOverSfx: {fileID: 8300000, guid: afcfa12f17d706541a5f1fafbb5a27ff, type: 3}
+  buttonClickSfx: {fileID: 8300000, guid: af6b2dd785b27724587f192e2d715528, type: 3}
+  solarWindEnabled: 1
+  solarWindFirstDelay: 15
+  solarWindIntervalMax: 22
+  solarWindIntervalMin: 10
+  solarWindWarningTime: 1.5
+  solarWindDuration: 2.5
+  solarWindStrength: 3
+  solarWindMaxStrength: 5.5
+  solarWindFullDifficultyScore: 1500
+  highestStartingIndex: 3
+  tiers:
+  - itemName: Moon
+    tierIndex: 0
+    sprite: {fileID: 7651021502835403324, guid: e67ad2988d875ca41ac73483b69006eb, type: 3}
+    scale: 0.0267
+    colliderRadius: 9.615
+    colliderOffset: {x: 0, y: 0}
+    mass: 2.2
+    pointsOnMerge: 1
+    mergeParticleColor: {r: 0.82, g: 0.82, b: 0.88, a: 1}
+    optionalPhysicsPrefab: {fileID: 0}
+    optionalPreviewPrefab: {fileID: 0}
+  - itemName: Mercury
+    tierIndex: 1
+    sprite: {fileID: 6020734150492601488, guid: 50dba1f8999009043be54c2f4cac8bc7, type: 3}
+    scale: 0.0352
+    colliderRadius: 10.347414
+    colliderOffset: {x: 0.09688298, y: 0}
+    mass: 2.07
+    pointsOnMerge: 3
+    mergeParticleColor: {r: 0.7, g: 0.62, b: 0.55, a: 1}
+    optionalPhysicsPrefab: {fileID: 0}
+    optionalPreviewPrefab: {fileID: 0}
+  - itemName: Mars
+    tierIndex: 2
+    sprite: {fileID: 5488416831070599175, guid: 129e34cbd18ff364fafbd8bc7d6d718e, type: 3}
+    scale: 0.0475
+    colliderRadius: 10.347414
+    colliderOffset: {x: 0.09688298, y: 0}
+    mass: 1.93
+    pointsOnMerge: 6
+    mergeParticleColor: {r: 0.93, g: 0.38, b: 0.22, a: 1}
+    optionalPhysicsPrefab: {fileID: 0}
+    optionalPreviewPrefab: {fileID: 0}
+  - itemName: Venus
+    tierIndex: 3
+    sprite: {fileID: -6806341998398721695, guid: 19bd7a95bedee1b428e73b36b2295b23, type: 3}
+    scale: 0.0642
+    colliderRadius: 10.347414
+    colliderOffset: {x: 0.09688298, y: 0}
+    mass: 1.8
+    pointsOnMerge: 10
+    mergeParticleColor: {r: 1, g: 0.72, b: 0.38, a: 1}
+    optionalPhysicsPrefab: {fileID: 0}
+    optionalPreviewPrefab: {fileID: 0}
+  - itemName: Earth
+    tierIndex: 4
+    sprite: {fileID: -2455688151791072841, guid: 6528e81a91376ad4fbdb25b85f266689, type: 3}
+    scale: 0.0871
+    colliderRadius: 9.259999
+    colliderOffset: {x: 0, y: 0}
+    mass: 1.67
+    pointsOnMerge: 15
+    mergeParticleColor: {r: 0.25, g: 0.6, b: 1, a: 1}
+    optionalPhysicsPrefab: {fileID: 0}
+    optionalPreviewPrefab: {fileID: 0}
+  - itemName: Uranus
+    tierIndex: 5
+    sprite: {fileID: -5977962722639635902, guid: acd8647123f2f3041ade593595387660, type: 3}
+    scale: 0.1033
+    colliderRadius: 8.96
+    colliderOffset: {x: 0, y: 0}
+    mass: 1.53
+    pointsOnMerge: 21
+    mergeParticleColor: {r: 0.45, g: 0.9, b: 0.95, a: 1}
+    optionalPhysicsPrefab: {fileID: 0}
+    optionalPreviewPrefab: {fileID: 0}
+  - itemName: Neptune
+    tierIndex: 6
+    sprite: {fileID: 6418374365506024369, guid: 4946b9479b6534a44b6a9d808f06cb8f, type: 3}
+    scale: 0.1078
+    colliderRadius: 9.865
+    colliderOffset: {x: 0, y: 0}
+    mass: 1.4
+    pointsOnMerge: 28
+    mergeParticleColor: {r: 0.3, g: 0.4, b: 0.98, a: 1}
+    optionalPhysicsPrefab: {fileID: 0}
+    optionalPreviewPrefab: {fileID: 0}
+  - itemName: Saturn
+    tierIndex: 7
+    sprite: {fileID: -2793304568864600292, guid: 561c1fd3644845e4fb57ae5664875232, type: 3}
+    scale: 0.1484
+    colliderRadius: 7.7632313
+    colliderOffset: {x: -0.34192756, y: 0.3077417}
+    mass: 1.27
+    pointsOnMerge: 36
+    mergeParticleColor: {r: 0.96, g: 0.82, b: 0.52, a: 1}
+    optionalPhysicsPrefab: {fileID: 0}
+    optionalPreviewPrefab: {fileID: 0}
+  - itemName: Jupiter
+    tierIndex: 8
+    sprite: {fileID: 8349700993594074207, guid: 6166e57cc549c624fa9f4d004e338b50, type: 3}
+    scale: 0.1315
+    colliderRadius: 10.1610565
+    colliderOffset: {x: -0.014951229, y: -0.09189367}
+    mass: 1.13
+    pointsOnMerge: 45
+    mergeParticleColor: {r: 0.88, g: 0.62, b: 0.42, a: 1}
+    optionalPhysicsPrefab: {fileID: 0}
+    optionalPreviewPrefab: {fileID: 0}
+  - itemName: The Sun
+    tierIndex: 9
+    sprite: {fileID: 7522115454531211976, guid: 9de86be041b03af4aa4ce8f74360bc98, type: 3}
+    scale: 0.1603
+    colliderRadius: 9.801739
+    colliderOffset: {x: 0.03813002, y: 0.09556029}
+    mass: 1
+    pointsOnMerge: 55
+    mergeParticleColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+    optionalPhysicsPrefab: {fileID: 0}
+    optionalPreviewPrefab: {fileID: 0}
