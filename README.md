@@ -1,6 +1,6 @@
 # Merge It – 2D Physics Merge Puzzle
 
-A Suika-style merge game made in Unity. Drop items into the box; two identical items merge into the next, bigger one. Reach the biggest item without letting the box overflow!
+A Suika-style merge game made in Unity. Drop items into the box; two identical items merge into the next, bigger one. Reach the biggest item without letting the box overflow! and break your high score!
 
 ### 🎮 [Play the Game Live in Your Browser](https://shathacode.github.io/MergeIt_Game/)
 
@@ -8,13 +8,8 @@ A Suika-style merge game made in Unity. Drop items into the box; two identical i
 
 ## Credits
 
-Course project for **[Course name & code]** at **[University]**.
-Thanks to **[Instructor name]** for the guidance throughout the course.
+Course project for **Game Design and Develpoment (CCS 3371)** at **King Khalid University**.
 
-| Team member | Main work |
-|---|---|
-| **[Friend's name]** | Core game system, Fruits theme, menus & UI, audio |
-| **Shatha [last name]** | Space theme (planets, background, UFO, stars), Solar Wind challenge, multi-screen support |
 
 ---
 
